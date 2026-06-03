@@ -9,7 +9,6 @@
     <h2>📋 Data Peminjaman</h2>
     <div style="display: flex; gap: 0.5rem;">
         <a href="{{ route('peminjaman.create') }}" class="btn btn-primary">+ Tambah Peminjaman</a>
-        <a href="{{ route('laporan.peminjaman.excel', ['status' => 'semua']) }}" class="btn btn-success">📊 Export Excel</a>
         <!-- Dropdown Export PDF -->
         <div style="position: relative; display: inline-block;">
             <button class="btn btn-info" style="background-color: #dc3545;" onclick="toggleDropdown()">
