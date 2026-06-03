@@ -25,6 +25,7 @@ Route::middleware(['auth'])->group(function () {
     
     // Laporan Export PDF
     Route::get('/laporan/peminjaman/pdf', [LaporanController::class, 'exportPeminjaman'])->name('laporan.peminjaman.pdf');
+
 });
 
 // Auth routes (login, register, logout)
